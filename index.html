@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para o Meu Amor ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & Theme Variables (Cores do Barcelona) */
+    :root {
+      --barca-blue: #004D98;
+      --barca-red: #A50044;
+      --barca-yellow: #EDBB00;
+      --bg-dark: #0a0e17;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --text-color: #f1f1f1;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 77, 152, 0.3) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(165, 0, 68, 0.3) 0%, transparent 40%);
+      color: var(--text-color);
+      min-height: 100vh;
+      padding-bottom: 50px;
+    }
+
+    /* Header & Hero */
+    header {
+      text-align: center;
+      padding: 50px 20px 30px;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      color: var(--barca-yellow);
+      text-shadow: 0 0 10px rgba(237, 187, 0, 0.3);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    /* Contador */
+    .timer-container {
+      background: linear-gradient(135deg, rgba(0, 77, 152, 0.6), rgba(165, 0, 68, 0.6));
+      border: 2px solid var(--barca-yellow);
+      border-radius: 20px;
+      max-width: 650px;
+      margin: 30px auto;
+      padding: 20px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      backdrop-filter: blur(8px);
+    }
+
+    .timer-title {
+      font-size: 1rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      color: var(--barca-yellow);
+      font-weight: 600;
+    }
+
+    .timer-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .time-box {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 12px 18px;
+      border-radius: 12px;
+      min-width: 80px;
+    }
+
+    .time-box span {
+      display: block;
+    }
+
+    .time-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .time-label {
+      font-size: 0.75rem;
+      color: var(--barca-yellow);
+      text-transform: uppercase;
+    }
+
+    /* Conteúdo Principal */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      color: var(--barca-yellow);
+      margin: 40px 0 20px 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--barca-blue), var(--barca-red));
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Cards - O que gosta nele & Como pessoa */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-left: 4px solid var(--barca-red);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 25px;
+      backdrop-filter: blur(5px);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      color: var(--barca-yellow);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card p {
+      line-height: 1.6;
+      color: #e0e0e0;
+      font-size: 0.98rem;
+    }
+
+    /* Carta */
+    .letter-card {
+      background: linear-gradient(180deg, rgba(0, 77, 152, 0.15), rgba(165, 0, 68, 0.15));
+      border: 1px solid rgba(237, 187, 0, 0.3);
+      border-radius: 20px;
+      padding: 35px;
+      line-height: 1.8;
+      font-size: 1.05rem;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .letter-card p {
+      margin-bottom: 15px;
+      color: #f5f5f5;
+    }
+
+    /* Galeria (9 Fotos + 2 Vídeos) */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .media-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid rgba(237, 187, 0, 0.2);
+      aspect-ratio: 1 / 1;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .media-item img, .media-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .media-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .video-item {
+      grid-column: span 1;
+      aspect-ratio: 16 / 9;
+    }
+
+    @media (min-width: 600px) {
+      .video-item {
+        grid-column: span 2;
+      }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Feliz aniversario meu amor</h1>
+    <p class="subtitle">Cada segundo ao teu lado é especial meu amor feliz aniversario❤️</p>
+    
+    <div class="timer-container">
+      <div class="timer-title">Estamos juntos há:</div>
+      <div class="timer-boxes">
+        <div class="time-box">
+          <span class="time-number" id="days">0</span>
+          <span class="time-label">Dias</span>
+        </div>
+        <div class="time-box">
+          <span class="time-number" id="hours">00</span>
+          <span class="time-label">Horas</span>
+        </div>
+        <div class="time-box">
+          <span class="time-number" id="minutes">00</span>
+          <span class="time-label">Minutos</span>
+        </div>
+        <div class="time-box">
+          <span class="time-number" id="seconds">00</span>
+          <span class="time-label">Segundos</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <h2 class="section-title">O Que Eu Penso de Ti</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-title">👀 O que eu amo em ti</div>
+        <p>"Eu gosto muito dos teus olhos, do cabelo, do teu sorriso lindo, o teu rosto e todo esse corpo 😭❤️"</p>
+      </div>
+
+      <div class="card" style="border-left-color: var(--barca-blue);">
+        <div class="card-title">🌟 Como ele é como pessoa</div>
+        <p>"Como pessoa, tu es incrível, tens um lindo coração, muito simpático e educado, tens empatia, ajudas sempre as pessoas quando precisam, es alegre e honesto."</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Uma Carta Para Ti 💌</h2>
+    <div class="letter-card">
+      <p>Meu amor, primeiramente quero agradecer a Deus por me permitir estar presente a mais uma nova fase da tua vida, um novo ciclo inicia-se hoje, que tudo o que passou permaneça aonde deve permanecer, no passado.</p>
+      <p>Que leves contigo simplesmente as lições que a vida te deu e que nunca te esqueças que Deus sempre será por ti.</p>
+      <p>Amor, sabes muito bem o que eu penso sobre ti. Eu faço questão de dizer não apenas em datas especiais como esta, mas também de relembrar sempre no nosso dia a dia. Mesmo assim, quando chega o momento, eu sempre sinto que me faltam palavras para descrever o quanto eu te admiro e o quanto eu te amo.</p>
+      <p>Para esta nova fase, eu desejo-te acima de tudo a presença de Deus. Saiba que com Ele ao teu lado e tu também ao lado Dele, todos os teus sonhos serão realizados. Desejo-te muita saúde meu amor, muita paz, alegria, sucessos sucessivos, e obviamente também desejo mais tempo ao meu lado 😁</p>
+      <p>Amo-te muito meu amor, e é contigo que eu quero estar sempre. ❤️</p>
+    </div>
+
+    <h2 class="section-title">Nossas Memórias 📸</h2>
+    <div class="media-grid">
+      <div class="media-item"><img src="foto1.jpeg" alt="Foto 1"></div>
+      <div class="media-item"><img src="foto2.jpeg" alt="Foto 2"></div>
+      <div class="media-item"><img src="foto3.jpeg" alt="Foto 3"></div>
+      <div class="media-item"><img src="foto4.jpeg" alt="Foto 4"></div>
+      <div class="media-item"><img src="foto5.jpeg" alt="Foto 5"></div>
+      <div class="media-item"><img src="foto6.jpeg" alt="Foto 6"></div>
+      <div class="media-item"><img src="foto7.jpeg" alt="Foto 7"></div>
+      <div class="media-item"><img src="foto8.jpeg" alt="Foto 8"></div>
+      <div class="media-item"><img src="foto9.jpeg" alt="Foto 9"></div>
+
+      <div class="media-item video-item">
+        <video controls>
+          <source src="video1.mp4" type="video/mp4">
+          O teu navegador não suporta vídeos.
+        </video>
+      </div>
+      <div class="media-item video-item">
+        <video controls>
+          <source src="video2.mp4" type="video/mp4">
+          O teu navegador não suporta vídeos.
+        </video>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    Feito com amor de cassia❤️ | Visca el Barça 🔵🔴
+  </footer>
+
+  <script>
+    // Data de início do namoro: 08/10/2023
+    const startDate = new Date('2023-10-08T00:00:00');
+
+    function updateTimer() {
+      const now = new Date();
+      const difference = now - startDate;
+
+      const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((difference / 1000 / 60) % 60);
+      const seconds = Math.floor((difference / 1000) % 60);
+
+      document.getElementById('days').innerText = days;
+      document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+      document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+    }
+
+    setInterval(updateTimer, 1000);
+    updateTimer();
+  </script>
+</body>
+</html>
